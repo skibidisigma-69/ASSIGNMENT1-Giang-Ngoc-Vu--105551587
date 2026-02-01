@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Ứng dụng Thể dục Dụng cụ</string>
+    <string name="app_title">Ứng dụng Thể dục Dụng cụ</string>
+    <string name="perform">THỰC HIỆN</string>
+    <string name="deduct">TRỪ ĐIỂM</string>
+    <string name="reset">ĐẶT LẠI</string>
+    <string name="element">Động tác: %1$d / 10</string>
+    <string name="routine_complete">Hoàn thành bài tập!</string>
+    <string name="deduction_taken">Đã trừ điểm!</string>
+    <string name="change_language">VI</string>
+</resources>
